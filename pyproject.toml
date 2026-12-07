@@ -1,0 +1,16 @@
+[project]
+name = "evergreen-the-lost-world"
+version = "1.0.0"
+description = "A relaxing open-world survival adventure in pixel art, built with Pygame CE."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["pygame-ce>=2.5.0", "numpy>=1.24"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+filterwarnings = ["ignore:no fast renderer available"]
